@@ -46,7 +46,7 @@ Everything else, such as the ordering of sections, the keeping of history, the a
 
 **Section number** - the position of a section in the outline, written as ordinals joined by points, such as 1, 1.1, 1.1.1, and 1.2. It is not kept on the section. It is worked out from the outline when a document is compiled for export and numbered output is asked for, and it is never typed in by hand. **Intended.**
 
-**Black box, state machine, and clear box** - the meaning writers give to depths 1, 2, and 3 when they write specifications. Depth 1 states what a part is and the conditions it must meet. Depth 2 states the important rules, as states and transitions. Depth 3 gives the full detail needed to carry the work out. The Knowledge Base holds the three depths and does not require this reading. **Intended.**
+**Levels of elaboration** - the progressive zoom writers give to depths 1, 2, and 3 in structured writing: depth 1 states the topic's purpose and outward conditions (overview), depth 2 states the governing rules and how conditions change (behavior), and depth 3 gives the full working detail needed to act on it (particulars). The Knowledge Base holds the three depths and does not require this reading. **Intended.**
 
 **Passage** - a block of a section's writing: ordinary text, a quotation, a code sample, or a list item.
 
