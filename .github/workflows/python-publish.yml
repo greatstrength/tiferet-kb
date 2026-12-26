@@ -29,7 +29,7 @@ jobs:
       id-token: write
       contents: read
     env:
-      TIFERET_KB_SILENT_IMPORTS: "1"
+      TIFERET_SILENT_IMPORTS: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -82,7 +82,7 @@ jobs:
       id-token: write
       contents: read
     env:
-      TIFERET_KB_SILENT_IMPORTS: "1"
+      TIFERET_SILENT_IMPORTS: "1"
     steps:
       - name: Checkout release tag
         uses: actions/checkout@v4

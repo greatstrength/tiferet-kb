@@ -43,7 +43,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      TIFERET_KB_SILENT_IMPORTS: "1"
+      TIFERET_SILENT_IMPORTS: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
