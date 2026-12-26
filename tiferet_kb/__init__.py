@@ -46,7 +46,7 @@ try:
     )
 except Exception as e:
     import os, sys
-    if not os.getenv('TIFERET_KB_SILENT_IMPORTS'):
+    if not os.getenv('TIFERET_SILENT_IMPORTS'):
         print(f'Warning: Failed to import tiferet_kb modules: {e}', file=sys.stderr)
 
 # *** version
